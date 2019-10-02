@@ -8,8 +8,8 @@
  Regex
 
 ## Comment faire...
- Son IDE ?
- Une clé unique avec deux int
+ Son IDE ?  
+ [Une clé unique avec deux int](https://github.com/Snouf-ID/WikiCPP/wiki/Une-cl%C3%A9-unique-avec-deux-int) ?    
 
 ## Maths :
  Calculer l'angle entre deux vecteur
