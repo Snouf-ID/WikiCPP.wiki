@@ -1,0 +1,1 @@
+* CTRL+F7 -> rebuild only current .cpp  
