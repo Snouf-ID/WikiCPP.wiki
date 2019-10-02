@@ -1,0 +1,17 @@
+# WIKI C++
+
+## Raccourci clavier
+ Visual studio 2017
+ Blender
+
+## C++
+ Regex
+
+## Comment faire...
+ Son IDE ?
+ Une clé unique avec deux int
+
+## Maths :
+ Calculer l'angle entre deux vecteur
+
+## Error rencontrées 
