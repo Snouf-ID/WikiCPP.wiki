@@ -5,7 +5,15 @@
  Blender  
 
 ## C++
- Regex
+ Regex  
+ Namespace  
+ Set vs unordered_map  
+ Classe non modifiable  
+ Parcourir un conteneur  
+ Final  
+ Constexp  
+ Shareptr  
+ 
 
 ## Comment faire...
  Son IDE ?  
