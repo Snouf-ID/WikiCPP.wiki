@@ -16,10 +16,19 @@
  Volatile  
  Std::function  
  Getter and Setter  
+ Static  
+ Const static vs define  
+ Thread et mutex  
+ Condition && vs ||  
+ Décalage de bit <<  
+ 
 
 ## Comment faire...
  Son IDE ?  
- [Une clé unique avec deux int](https://github.com/Snouf-ID/WikiCPP/wiki/Une-cl%C3%A9-unique-avec-deux-int) ?    
+ [Une clé unique avec deux int](https://github.com/Snouf-ID/WikiCPP/wiki/Une-cl%C3%A9-unique-avec-deux-int) ?   
+ Un P2P en UDP ?  
+ Une animation 3D ?  
+ Un thread de rendu ?  
 
 ## Maths :
  Calculer l'angle entre deux vecteur
