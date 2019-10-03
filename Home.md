@@ -13,7 +13,9 @@
  Final  
  Constexp  
  Shareptr  
- 
+ Volatile  
+ Std::function  
+ Getter and Setter  
 
 ## Comment faire...
  Son IDE ?  
