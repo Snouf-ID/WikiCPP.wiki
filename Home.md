@@ -21,7 +21,7 @@
  Thread et mutex  
  Condition && vs ||  
  Décalage de bit <<  
- 
+ Allocation void*  
 
 ## Comment faire...
  Son IDE ?  
