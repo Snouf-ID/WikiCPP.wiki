@@ -22,9 +22,7 @@
  Condition && vs ||  
  Décalage de bit <<  
  Allocation void*  
- Float incrémentation  
-myMax[i] = nextafterf(myMax[i], std::numeric_limits<float>::max());
-
+ [Float incrémentation](https://github.com/Snouf-ID/WikiCPP/wiki/Float-incr%C3%A9mentation)  
 
 ## Comment faire...
  Son IDE ?  
