@@ -6,6 +6,7 @@ extrude : e
 make face or edge with vertex/edge : f  
 calculate normal : ctrl+n (face outside), ctrl+shift+n (face inside)  
 select connect only : l or crtl+l  
+delete doublon : ctrl+v -> remove double  
 
 Object Mode :  
 
