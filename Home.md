@@ -32,6 +32,7 @@
  Un thread de rendu ?  
 
 ## Maths :
- Calculer l'angle entre deux vecteur
+ Calculer l'angle entre deux vecteur  
+ Detection de collision OBB (SAT)  
 
 ## Error rencontrées 
