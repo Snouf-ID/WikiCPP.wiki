@@ -33,6 +33,6 @@
 
 ## Maths :
  Calculer l'angle entre deux vecteur  
- Detection de collision OBB (SAT)  
+ [Détection de collision OBB 3D (SAT)](https://github.com/Snouf-ID/WikiCPP/wiki/D%C3%A9tection-de-collision-OBB-3D-(SAT))  
 
 ## Error rencontrées 
