@@ -1,14 +1,19 @@
-Edit Mode :  
+### ALL Mode :  
 
-split edge : w -> subdivide or ctrl+e -> subdivide  
-selection : b  
-extrude : e  
-make face or edge with vertex/edge : f  
-calculate normal : ctrl+n (face outside), ctrl+shift+n (face inside)  
-select connect only : l or crtl+l  
-delete doublon : ctrl+v -> remove double  
+déplacement droite/gauche.haut/bas view : **shift + drag_middel_mouse_button**  (before blender 2.8 it was shift or ctrl + MMB, see [this](https://blender.stackexchange.com/questions/121664/blender-2-8-panning-in-the-viewport))  
+vue du dessus : **NumPad7**  
 
-Object Mode :  
+### Edit Mode :  
 
-fusion : ctrl+j  
-select all : a  
+split edge : **w -> subdivide** or **ctrl+e -> subdivide**  
+selection : **b**  
+extrude : **e**  
+make face or edge with vertex/edge : **f**  
+calculate normal : **ctrl+n** (face outside), **ctrl+shift+n** (face inside)  
+select connect only : **l** or **crtl+l**  
+delete doublon : **ctrl+v -> remove double**  
+
+### Object Mode :  
+
+fusion : **ctrl+j**  
+select all : **a**  
