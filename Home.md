@@ -23,7 +23,7 @@
  Décalage de bit <<  
  Allocation void*  
  [Float incrémentation](https://github.com/Snouf-ID/WikiCPP/wiki/Float-incr%C3%A9mentation)  
- ::x or ::x()  
+ [::x or ::x()](https://github.com/Snouf-ID/WikiCPP/wiki/::x-or-::x())  
 
 ## Comment faire...
  Son IDE ?  
