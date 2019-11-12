@@ -3,7 +3,7 @@
 ## Raccourci clavier
  [Visual Studio 2017](https://github.com/Snouf-ID/WikiCPP/wiki/Raccourci-clavier-:-Visual-studio-2017)  
  [Blender](https://github.com/Snouf-ID/WikiCPP/wiki/Blender)  
- [Windows10](https://github.com/Snouf-ID/WikiCPP/wiki/Blender)  
+ [Windows10](https://github.com/Snouf-ID/WikiCPP/wiki/Windows-10)  
 
 ## C++
  Regex  
