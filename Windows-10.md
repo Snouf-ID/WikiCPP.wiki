@@ -1,0 +1,1 @@
+Changer instantanément de fenêtre : ALT + ECHAP ( plus rapide que ALT + TAB )  
