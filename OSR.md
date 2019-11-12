@@ -1,0 +1,1 @@
+Les OSR ( off screen rendering ) sont un autre terme pour les FBO. C'est un endroit de rendu autre que directement sur l'écran.  
