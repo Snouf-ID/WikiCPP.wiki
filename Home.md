@@ -26,7 +26,7 @@
  [::x or ::x()](https://github.com/Snouf-ID/WikiCPP/wiki/::x-or-::x())  
 
 ## OpenGL
- OSR  
+ [OSR](https://github.com/Snouf-ID/WikiCPP/wiki/OSR)  
 
 ## Comment faire...
  Son IDE ?  
