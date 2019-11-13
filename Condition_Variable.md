@@ -1,0 +1,1 @@
+https://fr.cppreference.com/w/cpp/thread/condition_variable  
