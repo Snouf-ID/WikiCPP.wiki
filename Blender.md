@@ -12,7 +12,7 @@ split edge : **w -> subdivide** or **ctrl+e -> subdivide**
 selection : **b**  
 extrude : **e**  
 make face or edge with vertex/edge : **f**  
-calculate normal : **ctrl+n** (face outside), **ctrl+shift+n** (face inside)  
+calculate normal : **shift+n** or **shift+ctrl+n** ( before 2.8 **ctrl+n** (face outside), **ctrl+shift+n** (face inside) )  
 select connect only : **l** or **crtl+l**  
 delete doublon : **ctrl+v -> remove double**  
 
