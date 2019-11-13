@@ -103,6 +103,9 @@ Perf :
 2D/ OBB 3D = SAT  
 3D -> GJK  
 
+https://www.gamedev.net/forums/topic/147719-aabb--obb-intersection/  
+http://www.r-5.org/files/books/computers/algo-list/realtime-3d/Christer_Ericson-Real-Time_Collision_Detection-EN.pdf  
+
 Si on veut de plus avoir le vecteur de pénétration, pour faire avancer l'objet uniquement sur la zone disponible par exp :  
 
 La méthode classique consiste à utiliser l’algorithme GJK . C'est un algorithme assez compliqué avec beaucoup de pièces mobiles, donc il peut être difficile à implémenter. Cependant, il existe de nombreuses implémentations sur le Web que vous pourrez peut-être adapter.
