@@ -25,6 +25,7 @@
  Allocation void*  
  [Float incrémentation](https://github.com/Snouf-ID/WikiCPP/wiki/Float-incr%C3%A9mentation)  
  [::x or ::x()](https://github.com/Snouf-ID/WikiCPP/wiki/::x-or-::x())  
+ [Création/suppression/copie de dossier/fichier](https://github.com/Snouf-ID/WikiCPP/wiki/::x-or-::x())  
 
 ## OpenGL
  [OSR](https://github.com/Snouf-ID/WikiCPP/wiki/OSR)  
