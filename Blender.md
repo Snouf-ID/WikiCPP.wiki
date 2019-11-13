@@ -6,6 +6,8 @@ vue du dessus : **NumPad7**
 ### Edit Mode :  
 
 add new vertex : select one vertex and use **ctrl+left-clic**  
+merge two vertex : **alt+m**  
+duplicate selection : **shift+d**  
 split edge : **w -> subdivide** or **ctrl+e -> subdivide**  
 selection : **b**  
 extrude : **e**  
