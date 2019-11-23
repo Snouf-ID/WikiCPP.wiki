@@ -2,6 +2,7 @@
 
 déplacement droite/gauche.haut/bas view : **shift + drag_middel_mouse_button**  (before blender 2.8 it was shift or ctrl + MMB, see [this](https://blender.stackexchange.com/questions/121664/blender-2-8-panning-in-the-viewport))  
 vue du dessus : **NumPad7**  
+vue du gauche/droite/back/front : **NumPad1** || **ctr + NumPad1** || **NumPad3** || **ctr + NumPad3**  
 
 ### Edit Mode :  
 
