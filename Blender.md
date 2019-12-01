@@ -16,6 +16,7 @@ make face or edge with vertex/edge : **f**
 calculate normal : **shift+n** or **shift+ctrl+n** ( before 2.8 **ctrl+n** (face outside), **ctrl+shift+n** (face inside) )  
 select connect only : **l** or **crtl+l**  
 delete doublon : **ctrl+v -> remove double**  
+selection cut to new object : **p -> selection**  
 
 ### Object Mode :  
 
