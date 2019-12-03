@@ -22,3 +22,10 @@ selection cut to new object : **p -> selection**
 
 fusion : **ctrl+j**  
 select all : **a**  
+
+### Animation Mode :  
+24 keyframe = 1s si on est en rendu fps 24.  
+60 keyframe = 1s si on est en rendu fps 60.  
+Le frame time se change dans 3eme icone (imprimante, Dimensions, Frame rate)  
+Scale frame : **s** ( selectionner avant les frames avec clic ou A pour all )  
+Afficher le temps a la place des keyframes : **ctrl+t** 
