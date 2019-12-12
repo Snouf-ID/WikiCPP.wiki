@@ -1,0 +1,3 @@
+Error :  
+Si on effectue un memcpy d'un pointeur qui chevauche la plage mémoire de la destination ou qui est la destination ( memcpy(ptr1, ptr1, value) ) alors le comportement est [indéfini](https://stackoverflow.com/questions/43834781/behaviour-of-memcpy-when-pointers-are-identical).  
+"Imaginez une implémentation hypothétique qui met à zéro la mémoire de destination avant de copier quoi que ce soit - rien dans la spécification ne l'interdit."  
