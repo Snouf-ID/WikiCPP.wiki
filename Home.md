@@ -31,6 +31,7 @@
 
 ## OpenGL
  [OSR](https://github.com/Snouf-ID/WikiCPP/wiki/OSR)  
+ [Interface blocks / Uniform buffer objects / Struct](https://github.com/Snouf-ID/WikiCPP/wiki/Interface-blocks---Uniform-buffer-objects---Struct)  
 
 ## Comment faire...
  Son IDE ?  
