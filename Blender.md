@@ -32,3 +32,7 @@ afficher le temps a la place des keyframes : **ctrl+t**
 lier l'objet aux bones (armature) : **ctrl+p**  
 insert keyframe : **i**  
 visibilité des os : menu coté droit, icon posture/os, **viewport -> name + visibility**  
+
+## Error Export :  
+si il manque des parties au collada, enregister autre nom, selectionner animation/armature a droite, ect..  
+si tout le model part dans tout les sens, faire le model -> apply -> position + scale/rot  
