@@ -36,3 +36,8 @@ visibilité des os : menu coté droit, icon posture/os, **viewport -> name + vis
 ## Error Export :  
 si il manque des parties au collada, enregister autre nom, selectionner animation/armature a droite, ect..  
 si tout le model part dans tout les sens, faire le model -> apply -> position + scale/rot  
+
+
+https://blender.stackexchange.com/questions/63672/in-edit-mode-is-it-possible-to-invert-selection  
+http://designsync.com.au/how-to-save-your-vertex-edge-or-face-selections-in-blender%EF%BB%BF/  
+https://blender.stackexchange.com/questions/19450/how-to-assign-a-specific-weight-to-vertices-instead-of-painting-it  
