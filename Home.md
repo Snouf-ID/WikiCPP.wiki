@@ -33,6 +33,11 @@
  [OSR](https://github.com/Snouf-ID/WikiCPP/wiki/OSR)  
  [Interface blocks / Uniform buffer objects / Struct](https://github.com/Snouf-ID/WikiCPP/wiki/Interface-blocks---Uniform-buffer-objects---Struct)  
  https://stackoverflow.com/questions/45630060/what-happens-when-binding-a-vao-without-unbinding-another-bound-vao  
+ Pas besoin de unbind VAO (surtout si bind de suite un nouveau, sur pas de nouveau gen entre deux)  
+ https://learnopengl.com/Advanced-OpenGL/Instancing
+ Les uniforms c'est bien mais lors de l'instancing de model avec des bones, ca va faire bc de data unfirmors, il vaut 
+ mieux rajouter un tableau au vao et le subdata chaque frame ( test perf a faire ). Cela marche grace au decalage : 
+ glVertexAttribDivisor.    
 
 ## Comment faire...
  Son IDE ?  
