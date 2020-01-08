@@ -32,6 +32,7 @@
 ## OpenGL
  [OSR](https://github.com/Snouf-ID/WikiCPP/wiki/OSR)  
  [Interface blocks / Uniform buffer objects / Struct](https://github.com/Snouf-ID/WikiCPP/wiki/Interface-blocks---Uniform-buffer-objects---Struct)  
+ https://stackoverflow.com/questions/45630060/what-happens-when-binding-a-vao-without-unbinding-another-bound-vao  
 
 ## Comment faire...
  Son IDE ?  
