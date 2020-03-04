@@ -54,3 +54,4 @@
 
 ## Error rencontrées  
  [memcpy](https://github.com/Snouf-ID/WikiCPP/wiki/memcpy)  
+ [firend class](https://github.com/Snouf-ID/WikiCPP/wiki/friend-class)  
