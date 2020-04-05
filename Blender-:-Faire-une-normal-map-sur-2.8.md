@@ -18,3 +18,7 @@ Augmenter la ray distance pour que le rendu soit pas coupé ( ray > model, 10 va
 Lancé le rendu avec "Bake".  
 Normalement, si les materials ont bien été add, il y a pas de soucis.  
 Exporter l'image.  
+
+https://www.youtube.com/watch?v=h24akA8K-40
+
+https://www.youtube.com/watch?v=ToVkEk5O208
