@@ -41,3 +41,4 @@ si tout le model part dans tout les sens, faire le model -> apply -> position + 
 https://blender.stackexchange.com/questions/63672/in-edit-mode-is-it-possible-to-invert-selection  
 http://designsync.com.au/how-to-save-your-vertex-edge-or-face-selections-in-blender%EF%BB%BF/  
 https://blender.stackexchange.com/questions/19450/how-to-assign-a-specific-weight-to-vertices-instead-of-painting-it  
+https://blender.stackexchange.com/questions/42778/how-to-merge-vertex-groups  
