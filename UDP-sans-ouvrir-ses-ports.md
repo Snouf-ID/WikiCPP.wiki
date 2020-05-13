@@ -1,0 +1,3 @@
+https://stackoverflow.com/questions/59484802/ice-vs-stun-vs-turn
+La suite de ce document décrit l'API ISteamNetworking. Pour effectuer des connexions derrière le NAT d'origine, l'API réseau Steam utilise la bibliothèque de percement de NAT libjingle ou, si aucune connexion directe n'a pu être effectuée, elle utilise les serveurs relais de Steam.
+https://partner.steamgames.com/doc/features/multiplayer/networking
