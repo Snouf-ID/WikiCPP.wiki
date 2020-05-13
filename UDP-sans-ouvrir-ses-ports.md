@@ -15,3 +15,5 @@ https://stackoverflow.com/questions/10695205/how-webrtc-use-libjingle
 https://medium.com/leaningtech/porting-a-c-multiplayer-game-to-the-web-with-cheerp-webrtc-and-firebase-29fbbc62c5ca
 
 https://gist.github.com/zziuni/3741933
+
+https://libnice.freedesktop.org/libnice/
