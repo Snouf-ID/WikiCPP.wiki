@@ -11,3 +11,5 @@ WebRTC met l'accent sur Javascript principalement parce que son utilité princip
 Libjingle est écrit en C ++, donc peut être utilisé seul sans WebRTC. Cependant, je recommande d'utiliser les fonctionnalités de Libjingle via les API WebRTC.
 
 https://stackoverflow.com/questions/10695205/how-webrtc-use-libjingle
+
+https://medium.com/leaningtech/porting-a-c-multiplayer-game-to-the-web-with-cheerp-webrtc-and-firebase-29fbbc62c5ca
