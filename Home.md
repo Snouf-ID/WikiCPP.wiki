@@ -1,5 +1,7 @@
 # WIKI C++
 
+https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps
+
 ## Raccourci clavier
  [Visual Studio 2017](https://github.com/Snouf-ID/WikiCPP/wiki/Raccourci-clavier-:-Visual-studio-2017)  
  [Blender](https://github.com/Snouf-ID/WikiCPP/wiki/Blender)  
