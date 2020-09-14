@@ -34,6 +34,7 @@ insert keyframe : **i**
 visibilité des os : menu coté droit, icon posture/os, **viewport -> name + visibility**  
 
 ### Bake Mode :  
+https://www.youtube.com/watch?v=nJ0PM7m9TJc    
 ## Normal :  
 Faire un mesh low poly et un hight poly.  
 Le Mesh low poly, supprimer le material par defaut et lui en faire un nouveau.  
