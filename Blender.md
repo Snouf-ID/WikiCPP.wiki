@@ -33,6 +33,17 @@ lier l'objet aux bones (armature) : **ctrl+p**
 insert keyframe : **i**  
 visibilité des os : menu coté droit, icon posture/os, **viewport -> name + visibility**  
 
+### Bake Mode :  
+## Normal :  
+Faire un mesh low poly et un hight poly.  
+Le Mesh low poly, supprimer le material par defaut et lui en faire un nouveau.  
+Ajouter une "image texture" bloc dans la ShaderEditor view et faire une new image dans ce bloc.  
+Passer en rendu Cycles a la place de Eevee. Sélectionner avec ctrl tout les hp model voulu pour le bake et en dernier le mesh low poly.
+Cocher select to active et distance (Extrusion) avec un valeur cohérente (0.1?).  
+Si les couleurs verte ou autre patch étrange apparaissent il faut légèrement scale le low poly model car il dépasse du hight poly.  
+Si il y a des espaces tout lisses étranges c'est que l'extrusion est trop petite ! Il faut toujours garder cette valeur le plus petit possible malgré tout.  
+Faire bake avec le mode sur "normal".  
+
 ## Error Export :  
 si il manque des parties au collada, enregister autre nom, selectionner animation/armature a droite, ect..  
 si tout le model part dans tout les sens, faire le model -> apply -> position + scale/rot  
