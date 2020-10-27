@@ -2,7 +2,7 @@
 
 Fonctionnement :
 L'animation nous donne une nouvelle position local pour chaque bones.
-Pour chaque bones, on le remet dans son repère local pour lui appliquer son 
+Pour chaque bones, on le remet dans son repère local (m_bones_inverse_bind_matrices) pour lui appliquer sa matrice local de l'animation ainsi que 
 
 Update des matrices de bones pour le shader :
 ```c++
