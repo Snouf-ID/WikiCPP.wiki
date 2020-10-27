@@ -2,7 +2,8 @@
 
 Fonctionnement :
 L'animation nous donne une nouvelle position local pour chaque bones.
-Pour chaque bones, on le remet dans son repère local (m_bones_inverse_bind_matrices) pour lui appliquer sa matrice local de l'animation ainsi que 
+Pour chaque bones, on le remet dans son repère local (m_bones_inverse_bind_matrices) pour lui appliquer sa matrice local d'animation et la world (local animation et world comprise dans le get world final -> bone.get_node()->get_world_matrix()). L'objet est donc bien animé a la bonne position dans le monde. On applique ensuite to_skeleton_space_matrix pour le ramener dans le repère du squelette.
+Enfin dans le shader, on applique la world du squelette pour placer tous les vertex au bon endroit dans le world.
 
 Update des matrices de bones pour le shader :
 ```c++
