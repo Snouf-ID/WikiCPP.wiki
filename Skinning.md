@@ -1,3 +1,5 @@
+# Proj Car : 
+
 Update des matrices de bones pour le shader :
 ```c++
 
@@ -72,5 +74,68 @@ void main()
 	mat4 world_view_proj = u_proj_matrix * u_view_matrix * u_world_matrix;
 	gl_Position = world_view_proj * vertex_i;
 
+}
+```
+
+# Ancien projet, HYPERION : 
+
+```c++
+void AnimationEntity::update(float iTime) {
+
+	glm::mat4 t = Maths::createTransformationMatrix(_position, _rotX, _rotY, _rotZ, _scaleX, _scaleY, _scaleZ);
+        _animator->update(iTime, t);
+	writeBufferInShader(_rootJoint); // ecriture des current_transform des joints
+
+}
+```
+
+```c++
+bool Animator::update(float delta, const glm::mat4& iTransformation) {
+	if (current_animation == nullptr) {
+		return false;
+	}
+
+	increaseAnimationTime(delta);
+	std::unordered_map<std::string, glm::mat4> currentPose = calculateCurrentAnimationPose();
+	applyPoseToJoints(currentPose, entity->getRootJoint(), iTransformation);
+	return true;
+}
+
+void Animator::applyPoseToJoints(std::unordered_map<std::string, glm::mat4> current_pose, Joint& joint, glm::mat4 parent_transform) 
+{
+	glm::mat4 current_local_transform = current_pose[joint._name];
+	glm::mat4 current_transform = parent_transform * current_local_transform;
+	for (Joint &child_joint : joint._child) {
+		applyPoseToJoints(current_pose, child_joint, current_transform);
+	}
+	current_transform *= joint.getInverseBindTransform();
+	joint.setAnimationTransform(current_transform);
+}
+```
+
+le shader :
+
+```c++
+#version 400 core
+
+layout(location = 0) in vec3 position;
+layout(location = 3) in ivec3 JointIds;
+layout(location = 4) in vec3 vertexWeight;
+
+uniform mat4 projectionMatrix;
+uniform mat4 viewMatrix;
+uniform mat4 qjointTransforms[50];
+
+void main()
+{
+	vec4 totalLocalPos = vec4(0.0);
+	
+	for(int i=0;i<3;i++){
+		mat4 jointTransform = qjointTransforms[JointIds[i]];
+		vec4 posePosition = jointTransform * vec4(position, 1.0);
+		totalLocalPos += posePosition * vertexWeight[i];
+	}
+
+	gl_Position = projectionMatrix * viewMatrix * totalLocalPos;
 }
 ```
