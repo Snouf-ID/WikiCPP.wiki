@@ -1,5 +1,9 @@
 # Proj Car : 
 
+Fonctionnement :
+L'animation nous donne une nouvelle position local pour chaque bones.
+Pour chaque bones, on le remet dans son repère local pour lui appliquer son 
+
 Update des matrices de bones pour le shader :
 ```c++
 
