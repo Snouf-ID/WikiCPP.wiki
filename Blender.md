@@ -34,7 +34,25 @@ insert keyframe : **i**
 visibilité des os : menu coté droit, icon posture/os, **viewport -> name + visibility**  
 
 ### Bake Mode :  
-https://www.youtube.com/watch?v=nJ0PM7m9TJc    
+https://www.youtube.com/watch?v=nJ0PM7m9TJc   
+### Bake Mode after photogrammetry:   
+- exporter le mesh en obj sans ses normals, triangulate face et sans material pour le bake normal ( cette étape supprime les méta data que blender cache)
+- faire de meme avec une version triangulate pour low poly, ou faire un instant mesh directement dessus. Si peur des méta data de instant mesh, refaire un import/export dans blender.
+- une fois les deux mesh low poly et hight poly importé dans blender, sur la meme pose, faire une cage en dupliquant le lp.
+- edit mode, alt + s, scale pour que rien dépasse, quitte a déplacer dernière face a la main.
+- faire shader smooth pour all, pas de auto smooth si pas de hard edge.
+- chacun son material
+- dans le material de lp, faire une image texture (alt+a, search, image_texture). Choisir sans alpha.
+Puis cliquer sur le bloc et sélectionner "non-color" plutot que srgb. Garder le bloc sélectionné. 
+- selectionner avec ctrl les objets hp (ou l'objet si un seul), puis en dernier le lp.
+- aller dans render (onglet a droite d'appareil photo)
+Selectionner "cycle"
+Bake type = normal (si diffuse, garder que color et pas les lumières)
+selected to Active
+Cage
+Ray distance = 0.3 ?
+cliquer sur bake.
+
 ## Normal :  
 Faire un mesh low poly et un hight poly.  
 Le Mesh low poly, supprimer le material par defaut et lui en faire un nouveau.  
