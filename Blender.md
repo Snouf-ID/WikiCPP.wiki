@@ -63,7 +63,7 @@ Si les couleurs verte ou autre patch étrange apparaissent il faut légèrement 
 Si il y a des espaces tout lisses étranges c'est que l'extrusion est trop petite ! Il faut toujours garder cette valeur le plus petit possible malgré tout.  
 Faire bake avec le mode sur "normal".  
 
-##Normal HS  
+## Normal HS :  
 https://blenderartists.org/t/shade-smooth-not-working/1171858  
 
 ## Error Export :  
