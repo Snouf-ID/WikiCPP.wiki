@@ -75,3 +75,5 @@ https://blender.stackexchange.com/questions/63672/in-edit-mode-is-it-possible-to
 http://designsync.com.au/how-to-save-your-vertex-edge-or-face-selections-in-blender%EF%BB%BF/  
 https://blender.stackexchange.com/questions/19450/how-to-assign-a-specific-weight-to-vertices-instead-of-painting-it  
 https://blender.stackexchange.com/questions/42778/how-to-merge-vertex-groups  
+
+Le bake de couleur est pas bon, un peu trop dark, il faut prendre emit par exp : https://www-reddit-com.translate.goog/r/blenderhelp/comments/p9q9vt/baked_texture_colour_is_a_bit_darker_in_blender/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=nui
