@@ -1,5 +1,8 @@
 # WIKI C++
 
+	int64_t ptr = reinterpret_cast<int64_t>(node);
+	std::cout << node->m_name << " ("<< ptr << ")" << std::endl;
+
 https://i.stack.imgur.com/WXp4u.png  
 https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps  
 https://www.sharetextures.com/textures/road  
