@@ -1,3 +1,5 @@
+https://polycount.com/discussion/219773/visible-normal-seams-when-baking-how-to-fix-that
+
 ### ALL Mode :  
 
 déplacement droite/gauche.haut/bas view : **shift + drag_middel_mouse_button**  (before blender 2.8 it was shift or ctrl + MMB, see [this](https://blender.stackexchange.com/questions/121664/blender-2-8-panning-in-the-viewport))  
